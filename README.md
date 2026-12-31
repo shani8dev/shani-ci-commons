@@ -1,6 +1,6 @@
 # shani-ci-commons
 
-Shared GitHub Actions reusable workflows for the Shanios ecosystem.
+Shared GitHub Actions reusable workflows for the Shani OS ecosystem.
 
 These templates are referenced by 9 of the 19 shani repos via `uses:`
 instead of copy-pasting workflow files. The other 10 repos roll their own

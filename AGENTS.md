@@ -7,7 +7,7 @@ done.
 
 ## What this repo is
 
-Shared GitHub Actions **reusable workflows** for the Shanios ecosystem —
+Shared GitHub Actions **reusable workflows** for the Shani OS ecosystem —
 `lint.yml` (shellcheck/py_compile), `test.yml` (pytest/bash test runners),
 `build.yml` (docker/manifest/container builds), `security.yml` (shani-keyring
 checksum sync + basic secret-pattern scanning), `notify-telegram.yml`
@@ -36,7 +36,7 @@ work (or fail) for real, it isn't verified.
 ## Test harness: shani-testbed (use it - and improve it, never invent around it)
 
 The ecosystem's real test harness is the sibling repo **`../shani-testbed`**
-(read its `README.md` and `AGENTS.md`). It installs a real ShaniOS image with
+(read its `README.md` and `AGENTS.md`). It installs a real Shani OS image with
 the real installer, boots its slots (`systemd-nspawn`, and UEFI + TPM VMs),
 runs real deploys and rollbacks, drives GUI apps through their accessibility
 tree, and checks web pages in a real headless browser. Every command runs from
